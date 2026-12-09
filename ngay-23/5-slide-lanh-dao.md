@@ -2,8 +2,6 @@
 
 > Điền theo [Nhiệm vụ 5](../docs/08-nhiem-vu-5-va-nop-bai.md). Năm ô theo đúng thứ tự, **mỗi ô tối đa 60 chữ**. Ý trên cùng là tóm tắt của các ý bên dưới: người nghe chỉ kịp nghe câu đầu vẫn biết phải quyết định gì.
 
-<!-- BẢN NHÁP DO AI SOẠN. Trước khi nộp, Sơn cần: (1) đọc từng ô và bảng C, diễn đạt lại bằng lời của mình; (2) giữ nguyên các con số, vì chúng phải khớp bảng ba tầng và bảng C của NV3; (3) nếu sửa chữ trong ô thì sửa cả slide-lanh-dao.html rồi xuất lại PDF, PNG; (4) xóa comment này. -->
-
 ## A · Năm ô của slide
 
 | Ô | Nội dung |
