@@ -2,21 +2,25 @@
 
 > Bảng 1 theo [Nhiệm vụ 1](../docs/04-nhiem-vu-1-gia-thuyet.md), bảng 2 theo [Nhiệm vụ 2](../docs/05-nhiem-vu-2-uu-tien.md). Ít nhất **5 việc**; tối đa 10. Việc không dùng thì để trống cả dòng ở hai bảng. Không xuống dòng và không dùng dấu `|` trong ô.
 
+Mốc thời gian: **ngày 0 = 04/01/2027**, ngày giả định để bắt đầu (thứ Hai đầu tiên của năm 2027, sau Demo Day 17/12/2026 và kỳ nghỉ cuối năm). Ngày 14 = 18/01/2027 · ngày 30 = 03/02/2027 · ngày 37 = 10/02/2027 · ngày 50 = 23/02/2027 · ngày 60 = 05/03/2027 · ngày 80 = 25/03/2027 · ngày 90 = 04/04/2027 · ngày 120 = 04/05/2027 · ngày 180 = 03/07/2027. Tết Nguyên đán 2027 rơi vào đầu tháng 2, giữa ngày 30 và ngày 50. "BQL thử" là một Ban quản lý đồng ý chạy thử; **hiện chưa có BQL nào đồng ý**. Nguồn U1, U2… là mã vấn đề trong `pilot/improvements.md` của repo SC-19 (repo riêng tư).
+
+**Hai loại phiếu.** *Phiếu lịch sử* là phiếu BQL thử đã xử lý trước đây, được ẩn danh rồi gán nhãn, dùng để chỉnh và để đánh giá. *Phiếu vận hành* là phiếu mới phát sinh trong lúc chạy bóng, dùng để đo thời gian, độ đủ trường và Sao Bắc Đẩu.
+
 ## Bảng 1 · Giả thuyết (Nhiệm vụ 1)
 
 Mẫu câu: *Ta tin rằng [làm X] cho [ai] sẽ [đạt kết quả Y]. Ta biết mình đúng khi [chỉ số] đạt [ngưỡng] trước [ngày].*
 
 | # | Việc, cho ai | Kết quả muốn đạt | Giả thuyết: Ta tin rằng … sẽ … | Chỉ số, ngưỡng, ngày kiểm chứng |
 |---|---|---|---|---|
-| 1 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 2 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 3 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 4 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 5 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 6 | | | | |
-| 7 | | | | |
-| 8 | | | | |
-| 9 | | | | |
+| 1 | Việc chìm (dữ liệu, bộ đề): xin BQL thử cho phép dùng phiếu cho thử nghiệm, rồi xây bộ đề phiếu lịch sử thật đã ẩn danh, cho nhóm và nhân viên tiếp nhận của BQL thử | Đo được tỷ lệ chuyển đúng bộ phận trên phiếu thật, bằng một mẫu đánh giá chưa từng dùng để chỉnh, trước khi cho AI tự chuyển phiếu | Ta tin rằng 800 phiếu lịch sử, gán nhãn loại, bộ phận, mức ưu tiên bởi 2 người chấm độc lập, chia thành 300 phiếu phát triển và 500 phiếu đánh giá cuối giữ riêng, sẽ đủ để đo đầu vào 1 cho cổng Mức 1 mà không bị "học vẹt" bộ đề | Có văn bản BQL thử cho phép dùng ≥ 800 phiếu lịch sử, chạy bóng trên phiếu vận hành và bấm giờ nhân viên, trước ngày 30 (03/02/2027); 800 phiếu gán nhãn xong, 2 người chấm khớp ≥ 90% về bộ phận, mẫu đánh giá cuối có ≥ 100 phiếu Cao, và bấm giờ xong 50 phiếu vận hành, trước ngày 50 (23/02/2027) |
+| 2 | Việc chìm (tuân thủ): hồ sơ phân loại rủi ro theo Luật Trí tuệ nhân tạo và đánh giá tác động xử lý dữ liệu cá nhân để lên Mức 2, cho BQL thử và nhóm | BQL thử chấp thuận cho AI tự động một phần (Mức 2) | Ta tin rằng một hồ sơ phân loại rủi ro kèm đánh giá tác động dữ liệu cá nhân sẽ đủ để người phụ trách pháp chế của BQL thử chấp thuận chạy Mức 2 | Hồ sơ được người phụ trách pháp chế BQL thử ký; số mục rủi ro mức cao chưa có biện pháp = 0; 100% trường dữ liệu cá nhân trong phiếu có ghi mục đích và cách che; trước ngày 60 (05/03/2027) |
+| 3 | AI phân loại phiếu báo hỏng, phản ánh và chuyển vào hàng đợi đúng bộ phận, từ Mức 0 lên Mức 1, cho nhân viên tiếp nhận BQL và cư dân khu thử | Phiếu tới đúng bộ phận gần như ngay, thay vì tối đa 4 giờ làm việc theo quy trình tham chiếu | Ta tin rằng để AI đề xuất loại, bộ phận, mức ưu tiên cho từng phiếu và tự chuyển các phiếu thường đã qua cổng sẽ đưa phần lớn phiếu vào đúng hàng đợi trong 15 phút mà không tăng lỗi chuyển sai | Trên 500 phiếu đánh giá cuối giữ riêng: đúng bộ phận ≥ 97% và 0 phiếu Cao bị hạ mức; báo cáo cổng giao trước ngày 90 (04/04/2027). Sau khi bật Mức 1: p95 thời gian vào hàng đợi < 15 phút với phiếu tự chuyển, đo trong 30 ngày đầu (sớm nhất ngày 120) |
+| 4 | Trợ lý hỏi lại tòa, tầng, vị trí khi cư dân báo hỏng còn thiếu, và nhận đúng căn cư dân gõ, cho cư dân và nhân viên BQL | BQL không phải gọi lại cư dân để hỏi vị trí trước khi cử kỹ thuật viên | Ta tin rằng hỏi lại đúng lúc và sửa lỗi thẻ nháp lấy sai căn (U8) sẽ tăng tỷ lệ phiếu đủ trường bắt buộc ngay lần gửi đầu | Tỷ lệ phiếu đủ trường bắt buộc ≥ 90% trên ≥ 300 phiếu vận hành, trước ngày 90 (04/04/2027) |
+| 5 | Hiện trích dẫn, link văn bản gốc và ngày hiệu lực trong câu trả lời về nội quy, phí, cho cư dân hỏi đáp | Cư dân tin câu trả lời mà không phải gọi BQL kiểm lại | Ta tin rằng bật lại trích dẫn (U1, do cấu hình `CHAT_CITATIONS=off`) và thêm ngày hiệu lực sẽ xử lý góp ý thiếu nguồn mà 6/11 người dùng thử đã nêu | ≥ 95% câu trả lời quy định có trích dẫn mở được trên bộ đề; ≤ 1 trên 8 người dùng thử đợt 2 còn góp ý thiếu nguồn; trước ngày 30 (03/02/2027) |
+| 6 | Đối chiếu tài liệu phí gửi xe trong RAG với biểu phí gốc do BQL công bố, cho cư dân hỏi phí | Biết chắc tài liệu đúng hay sai; nếu sai thì không còn câu trả lời sai số tiền | Ta tin rằng đối chiếu với biểu phí gốc sẽ xác định được nhãn "đã gồm VAT" hay số tiền trong tài liệu sai (U2: P03 nghi vì 1.227.273 × 1,1 = 1.350.000), và nếu sai thì sửa, nạp lại sẽ đưa số câu trả lời sai phí về 0 | Có kết luận đối chiếu bằng văn bản gốc (đúng hay sai, dòng nào) trước ngày 37 (10/02/2027); nếu phải sửa: 0 câu sai số tiền trên ≥ 40 câu hỏi phí sau khi nạp lại, trước ngày 50 (23/02/2027) |
+| 7 | Báo cư dân thời gian dự kiến xử lý xong phiếu theo SLA của từng loại sự cố | Cư dân biết khi nào xong, ít gọi hỏi tiến độ | Ta tin rằng hiện thời gian dự kiến theo SLA của BQL sẽ giảm cuộc gọi, tin nhắn hỏi tiến độ | Số cuộc gọi, tin hỏi tiến độ mỗi tuần giảm ≥ 30% so với 4 tuần trước khi bật, ở khu thử, trước ngày 180 (03/07/2027) |
+| 8 | Trả lời đúng ngôn ngữ cư dân dùng (tiếng Trung, tiếng Anh), cho cư dân nước ngoài | Cư dân nước ngoài dùng được trợ lý | Ta tin rằng thêm luật trả lời theo ngôn ngữ của câu hỏi (U10) sẽ xử lý lỗi trả lời tiếng Việt cho câu hỏi tiếng Trung | ≥ 95% câu trả lời đúng ngôn ngữ trên 20 ca đa ngôn ngữ thêm vào bộ đề, trước ngày 60 (05/03/2027) |
+| 9 | Đề xuất phương án vận hành thiết bị chung từ dữ liệu cảm biến (Digital Twin), cho quản lý vận hành BQL | Quản lý vận hành chuẩn bị sự kiện đông người, mưa lớn với ít lệnh hơn | Ta tin rằng phương án do AI lập trên dữ liệu thiết bị thật sẽ được quản lý duyệt mà không phải sửa trong phần lớn sự kiện | ≥ 80% phương án được duyệt không sửa trên ≥ 30 sự kiện thật, trước ngày 270 (01/10/2027) |
 | 10 | | | | |
 
 ## Bảng 2 · Chấm điểm ưu tiên (Nhiệm vụ 2)
@@ -25,15 +29,23 @@ Cột **Điểm** và **Hạng** để trống: chạy `python3 scripts/tinh_die
 
 | # | Độ phủ (1–5) | Tác động (1–5) | Tự tin (0,5 / 0,8 / 1) | Công sức (1–5) | Sẵn sàng dữ liệu (0–1) | Sẵn sàng đánh giá (0–1) | Rủi ro bị nuốt (0–1) | Điểm | Hạng | Chọn | Lý do |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | | | | | | | | | | | |
-| 2 | | | | | | | | | | | |
-| 3 | | | | | | | | | | | |
-| 4 | | | | | | | | | | | |
-| 5 | | | | | | | | | | | |
-| 6 | | | | | | | | | | | |
-| 7 | | | | | | | | | | | |
-| 8 | | | | | | | | | | | |
-| 9 | | | | | | | | | | | |
+| 1 | 5 | 3 | 0,8 | 3 | 0,2 | 0,4 | 0,1 | 2,47 | 6 | Tự làm | Đổi thứ hạng, bắt đầu trước việc 3: cổng Mức 1 cần 500 phiếu đánh giá cuối giữ riêng mà dữ liệu thật hiện là 0 (Sẵn sàng dữ liệu 0,2). Không có việc này thì việc 3 không thể qua cổng. Bộ đề trên dữ liệu riêng của BQL: rủi ro bị nuốt 0,1. Tự tin 0,8 vì nhu cầu cỡ mẫu chắc chắn, nhưng việc BQL đồng ý cho dùng phiếu chưa chắc |
+| 2 | 5 | 3 | 0,8 | 2 | 0,5 | 0,3 | 0,1 | 3,99 | 4 | Tự làm | Đổi thứ hạng: hạn cứng, phải có hồ sơ phân loại rủi ro trước khi chạy Mức 2. Phần dữ liệu cá nhân tối thiểu để được dùng phiếu cho thử nghiệm nằm trong văn bản cho phép của việc 1 (ngày 30), không chờ hồ sơ này. Đã có một phần (consent, NFR-09) nên Sẵn sàng dữ liệu 0,5; chưa có checklist chấm nên Sẵn sàng đánh giá 0,3 |
+| 3 | 5 | 4 | 0,5 | 2 | 0,3 | 0,4 | 0,3 | 2,87 | 5 | Tự làm | Việc AI chính của lộ trình, chọn cho NV3. Tự tin 0,5: mức rút ngắn thời gian và tỷ lệ đúng trên phiếu thật là ước lượng; eval Macro-F1 1,00 chỉ trên bộ tự soạn 70 ca liên quan phiếu (Sẵn sàng đánh giá 0,4). Phần riêng là danh mục bộ phận, SLA và quy trình duyệt của BQL nên rủi ro bị nuốt 0,3 |
+| 4 | 4 | 3 | 0,8 | 1 | 0,5 | 0,4 | 0,3 | 5,92 | 3 | Tự làm | Gần như đã xây (hỏi lại vị trí đạt 8/8 ca trong eval), chỉ còn sửa lỗi thẻ nháp lấy sai căn U8 và thiếu tòa S5.02 trong danh sách: Công sức 1. Tự tin 0,8 vì đã có số eval nhưng chưa đo trên phiếu thật |
+| 5 | 4 | 3 | 1 | 1 | 0,6 | 0,6 | 0,5 | 7,20 | 1 | Tự làm | Tự tin 1 vì có số đo và nguyên nhân đã kiểm: 6/11 người dùng thử góp ý thiếu nguồn; `scripts/deploy.sh` của SC-19 đặt mặc định `CHAT_CITATIONS=off` (AI đã đọc dòng 25); khi bật, trích dẫn đúng 56/56 trên eval. Công sức 1. Trích dẫn RAG là tính năng chung nên rủi ro bị nuốt 0,5 |
+| 6 | 3 | 4 | 0,8 | 1 | 0,4 | 0,5 | 0,1 | 6,61 | 2 | Tự làm | Mới có phản hồi nghi ngờ (V-P03-1: số lẻ nhân 1,1 ra đúng số tròn) và ghi chép của nhóm rằng tài liệu ghi "đã gồm VAT". File tài liệu không có trong repo nên chưa đọc được; chưa đối chiếu biểu phí gốc; chưa đo sau sửa. Vì vậy Tự tin hạ từ 1 xuống 0,8, các hệ số khác giữ nguyên. Tác động 4 vì nếu sai là lỗi sai phí (PG2); câu trả lời này đã hiện cho 5 người dùng thử |
+| 7 | 4 | 3 | 0,5 | 3 | 0,1 | 0,2 | 0,2 | 1,04 | 7 | Chờ | Chờ BQL thử công bố SLA theo loại sự cố (Sẵn sàng dữ liệu 0,1); không bịa thời hạn cho cư dân. Xem lại ngày 90 (04/04/2027): có SLA thì đưa vào tầng Tiếp theo, không có thì xem lại ngày 180 |
+| 8 | 1 | 2 | 0,8 | 1 | 0,9 | 0,3 | 0,9 | 0,70 | 8 | Mua | Rủi ro bị nuốt 0,9: mô hình nền đã trả lời đa ngôn ngữ (tiếng Nga ở phiên S24 đúng). Không tự xây, chỉ dùng khả năng có sẵn của mô hình: thêm một luật trong prompt và 20 ca eval. Độ phủ 1 vì mới 2/11 người gặp và chưa biết tỷ lệ cư dân nước ngoài (giả định A9 của PRD). Để ở backlog, không cam kết ngày giao |
+| 9 | 2 | 4 | 0,5 | 5 | 0,1 | 0,2 | 0,4 | 0,37 | 9 | Chờ | Dữ liệu thiết bị và cảm biến hiện là giả lập (Sẵn sàng dữ liệu 0,1), Công sức 5. Chờ tới khi có BQL chia sẻ dữ liệu hệ thống quản lý tòa nhà thật và việc 3 đã ổn ở Mức 2. Xem lại ngày 180 (03/07/2027) |
 | 10 | | | | | | | | | | | |
 
-- Vì sao việc hạng 1 đứng đầu: <!-- Điền: 1–2 câu, dẫn về hệ số nào -->
+- Vì sao việc hạng 1 đứng đầu: Việc 5 (trích dẫn) có điểm cơ bản 12 nhờ Tự tin 1 (đã đo 6/11 người góp ý thiếu nguồn, đã kiểm nguyên nhân cấu hình) và Công sức 1. Sẵn sàng trung bình 0,6 giữ được × 0,8, nhưng rủi ro bị nuốt 0,5 kéo xuống × 0,75, còn 7,20. Việc 6 trước đây đứng đầu với Tự tin 1; sau khi kiểm lại, lỗi VAT mới là nghi ngờ chưa đối chiếu nên Tự tin còn 0,8, điểm còn 6,61 và xuống hạng 2.
+
+**Thứ hạng cuối khác thứ hạng theo điểm ở đâu, và vì sao**
+
+- Hạng 1–3 (việc 5, 6, 4) đều `Tự làm`, là việc con của tầng Bây giờ, không phải việc chính. Cam kết giao: việc 5 và việc 4 ngày 14 (18/01/2027). Việc 6 có kết luận đối chiếu ngày 37 (10/02/2027) nếu nhận được biểu phí gốc cùng văn bản cho phép ngày 30.
+- Việc 2 (hạng 4), việc 3 (hạng 5) và việc 1 (hạng 6) là việc chính của tầng Bây giờ. **Việc 1 bắt đầu trước việc 3** dù hạng thấp hơn, vì cổng Mức 1 cần phiếu thật mà dữ liệu thật hiện chưa có. Việc 2 vào Bây giờ vì hạn cứng trước Mức 2.
+- Chọn **việc 3 (hạng 5) làm việc chính ở NV3**, không chọn việc hạng 1–3. Lý do: việc 5 là sửa cấu hình, việc 6 là đối chiếu dữ liệu, việc 4 là một bước con của luồng tạo phiếu. Việc 3 là việc AI trực tiếp quyết định thay người, nên mức tự động quyết định chi phí mỗi phiếu.
+- Việc 8 (hạng 8, `Mua`) nằm trong backlog của tầng Bây giờ, không cam kết ngày giao. Việc 7 (hạng 7) chưa vào vì đang `Chờ` SLA của BQL.
+- Việc 7 và 9 `Chờ`: ngày xem lại ghi ở cột Lý do (ngày 90 và ngày 180).

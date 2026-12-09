@@ -2,22 +2,26 @@
 
 > Điền theo [Nhiệm vụ 0](../docs/03-nhiem-vu-0-dau-vao.md). Có thì tận dụng, chưa có thì ghi việc cần làm. Cả hai lối đều đủ điểm; dùng số thật từ buổi trước được cộng điểm thưởng.
 
+**Nguồn đầu vào.** Sản phẩm là SC-19 · Trợ lý cư dân, dự án Build Phase của nhóm. Mọi đường dẫn dưới đây nằm trong repo `AI20K-Build-Phase-Cohort-5/P-001`, nhánh `main` (commit `93ac257`, 03/12/2026). **Repo này đang ở chế độ riêng tư** nên người chấm không mở được bằng cửa sổ ẩn danh. Vì vậy bài này không xin điểm thưởng số thật; các số vẫn ghi đúng như trong file để đối chiếu khi được cấp quyền. Trong repo chỉ dùng số tổng hợp, không có dữ liệu cư dân.
+
 ## A · Nhóm đã có gì
 
 Cột "Có / Chưa" ghi đúng một chữ: `Có` hoặc `Chưa`.
 
 | # | Đầu vào | Có / Chưa | Nếu có: tên file, link hoặc con số dùng lại | Dùng ở đâu, hoặc việc cần làm nếu chưa có |
 |---|---|---|---|---|
-| 1 | Kinh tế sản phẩm (CS9): chi phí mỗi việc, biên lợi nhuận, kịch bản, điều kiện dừng | <!-- Có / Chưa --> | <!-- Điền --> | <!-- Điền --> |
-| 2 | Tài liệu yêu cầu sản phẩm, ghi chép phỏng vấn khách | <!-- Có / Chưa --> | <!-- Điền --> | <!-- Điền --> |
-| 3 | Bộ bằng chứng: kết quả đánh giá, danh sách rủi ro, báo cáo chạy thử | <!-- Có / Chưa --> | <!-- Điền --> | <!-- Điền --> |
-| 4 | Bộ đề chuẩn, báo cáo đánh giá, cổng phát hành | <!-- Có / Chưa --> | <!-- Điền --> | <!-- Điền --> |
-| 5 | Kế hoạch tuân thủ: phân loại rủi ro, dữ liệu cá nhân | <!-- Có / Chưa --> | <!-- Điền --> | <!-- Điền --> |
-| 6 | Bảng theo dõi chỉ số, luật xử lý ngày 30/60/90 | <!-- Có / Chưa --> | <!-- Điền --> | <!-- Điền --> |
+| 1 | Kinh tế sản phẩm (CS9): chi phí mỗi việc, biên lợi nhuận, kịch bản, điều kiện dừng | Chưa | Chưa có file CS9 cho SC-19 (chưa có doanh thu, biên, kịch bản). Chỉ có chi phí LLM đo thật ở `docs/cost-performance.md`: 0,76 USD cho 433 lượt gọi trên production (0,00175 USD mỗi lượt, mức trần chưa trừ cache); ≈ 0,0004 USD mỗi lượt khi tính cache | NV3 mục B dùng chi phí LLM đo thật cộng các số ước lượng (ghi rõ). Việc cần làm, thuộc việc 1: sau khi BQL thử cho phép (ngày 30), bấm giờ nhân viên phân loại tay 50 phiếu vận hành trước ngày 50 (23/02/2027) để thay số phút ước lượng bằng số đo |
+| 2 | Tài liệu yêu cầu sản phẩm, ghi chép phỏng vấn khách | Có | `docs/prd.md` (Brief v0.4, PRD v0.18): chỉ số PG1 "phân loại và chuyển đúng bộ phận từ 90%", quy trình tham chiếu chuyển yêu cầu trong 4 giờ làm việc; `pilot/feedback/gop-y-2026-11-27.md` và `pilot/sessions/P01–P11.md`: góp ý của 11 cư dân dùng thử 27–28/11/2026 | Nguồn của việc 3–9 ở NV1; ngưỡng PG1 làm sàn cho cổng NV3 |
+| 3 | Bộ bằng chứng: kết quả đánh giá, danh sách rủi ro, báo cáo chạy thử | Có | `eval/results/report.md`: 150/151 câu đạt, phân loại báo hỏng Macro-F1 1,00, mức ưu tiên 31/31, khẩn cấp 39/39 lượt; `pilot/improvements.md`: 11 vấn đề U1–U11 xếp theo mức nghiêm trọng (6/11 người gặp thiếu trích dẫn); `pilot/usage/chat-log-2026-11-27_28.md`: 26 cuộc trò chuyện, 158 câu cư dân gõ | Việc 5, 6, 8 lấy thẳng từ U1, U2, U10; kết quả eval dùng để chấm Tự tin và Sẵn sàng đánh giá ở NV2 |
+| 4 | Bộ đề chuẩn, báo cáo đánh giá, cổng phát hành | Có | `eval/golden_dataset.yaml` (184 ca; báo cáo gần nhất chạy 151 câu) và ngưỡng phát hành `eval/thresholds.yaml`: routing 0,90 · priority 0,80 · emergency 1,0 | Dùng làm cổng hồi quy. Nhưng nhóm liên quan phiếu (ticket, vị trí, ưu tiên, sửa nháp) chỉ có 70 ca, do nhóm tự soạn, chưa có phiếu thật → việc 1 xây bộ đề 800 phiếu lịch sử thật (300 phiếu phát triển, 500 phiếu đánh giá cuối giữ riêng) ở tầng Bây giờ; Sẵn sàng đánh giá của các việc phân loại phiếu chấm ở mức vừa (0,4) |
+| 5 | Kế hoạch tuân thủ: phân loại rủi ro, dữ liệu cá nhân | Chưa | Mới có một phần: `pilot/consent.md` (phiếu đồng ý dùng thử) và NFR-09 trong `docs/prd.md` (che số điện thoại, không thu giấy tờ tùy thân). Chưa có phân loại rủi ro theo Luật Trí tuệ nhân tạo, chưa có đánh giá tác động xử lý dữ liệu cá nhân | Việc 2: lập hồ sơ phân loại rủi ro và đánh giá tác động dữ liệu cá nhân, xong trước ngày 60 (05/03/2027); bắt buộc trước khi lên Mức 2 |
+| 6 | Bảng theo dõi chỉ số, luật xử lý ngày 30/60/90 | Chưa | Đã có nguồn số liệu (LangSmith project `sc19-prod`, bảng `tickets` và nhật ký sửa phân loại theo US-09) nhưng chưa có bảng theo dõi và luật xử lý 30/60/90 | Dùng lịch rà soát ở [`4-ra-soat.md`](4-ra-soat.md); không thêm việc riêng |
 
 ## B · Mục tiêu và chỉ số
 
-- Chỉ số Sao Bắc Đẩu: <!-- Điền: một chỉ số thể hiện giá trị cho khách, có đơn vị và chu kỳ đo -->
-- Chỉ số đầu vào 1: <!-- Điền: yếu tố đội tác động trực tiếp được -->
-- Chỉ số đầu vào 2: <!-- Điền -->
-- Chỉ số đầu vào 3: <!-- Điền -->
+Quy ước: **[Đã đo]** là số có trong file nguồn ở bảng A · **[Ước lượng]** là số nhóm đoán, tự tin thấp · **[Mục tiêu]** là ngưỡng nhóm đặt trước khi đo. Tất cả số đã đo hiện là số trên bộ đề tự soạn hoặc bản thử, **chưa có số nào đo trên phiếu thật của một BQL đang vận hành**.
+
+- Chỉ số Sao Bắc Đẩu: Tỷ lệ % phiếu báo hỏng, phản ánh của cư dân trong tuần vào đúng hàng đợi bộ phận phụ trách trong ≤ 15 phút kể từ khi cư dân bấm Gửi, mà cư dân không phải hỏi lại tiến độ trong 48 giờ đầu; đơn vị %, tính cho mỗi khu thử, đo hằng tuần. Mẫu số: phiếu gửi trong tuần (thứ Hai đến Chủ nhật), không tính khẩn cấp, phiếu trùng, phiếu tự hủy. Tử số: phiếu trong mẫu số vào hàng đợi ≤ 15 phút, đúng bộ phận xử lý cuối cùng, và không có tin hay cuộc gọi hỏi tiến độ trong 48 giờ. Chốt số vào thứ Tư tuần sau. Tuần không có phiếu ghi "không có phiếu", không tính 0% hay 100%; tuần dưới 10 phiếu gộp với tuần kế tiếp khi so ngưỡng. [Đã đo] chưa có số trên vận hành thật; quy trình tham chiếu cho phép chuyển trong tối đa 4 giờ làm việc (`docs/prd.md`, mục 3.2). [Mục tiêu] tầng Bây giờ: có số nền đo trên ≥ 4 tuần phiếu vận hành trước ngày 90 (04/04/2027). Tầng Tiếp theo: ≥ 85%, trung bình 4 tuần liên tiếp, trong 8 tuần sau khi bật Mức 1. Mục tiêu 85% không đặt ở ngày 90 vì tự chuyển sớm nhất chỉ bật sau ngày 90.
+- Chỉ số đầu vào 1: Tỷ lệ phiếu AI phân loại và chuyển đúng bộ phận, so với nhãn người gán. [Đã đo] Macro-F1 1,00 trên nhóm báo hỏng của bộ đề tự soạn (`eval/results/report.md`). [Mục tiêu] ≥ 97% trên 500 phiếu đánh giá cuối giữ riêng, báo cáo trước ngày 90; sàn của PRD là 90%.
+- Chỉ số đầu vào 2: Tỷ lệ phiếu tạo ra đủ trường bắt buộc (loại, bộ phận, tòa, tầng hoặc căn, vị trí, mô tả) mà BQL không phải gọi lại hỏi thêm. [Đã đo] hỏi lại đúng khi thiếu vị trí ở nhóm "Vị trí sự cố" của bộ đề (8/8 trong báo cáo); có một lỗi thật ở pilot: thẻ nháp lấy sai căn của hồ sơ (U8). [Mục tiêu] ≥ 90% trên ≥ 300 phiếu vận hành trước ngày 90 (04/04/2027).
+- Chỉ số đầu vào 3: Tỷ lệ lần đổi trạng thái phiếu có thông báo tới cư dân trong 5 phút. [Đã đo] luồng thông báo có trong code và kiểm thử (`docs/resident-feedback.md`), chưa đo trên vận hành thật. [Mục tiêu] 100% (PRD ghi là bắt buộc), đo trên toàn bộ phiếu của khu thử mỗi tuần.

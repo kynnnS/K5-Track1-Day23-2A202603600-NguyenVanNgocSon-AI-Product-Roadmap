@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Lộ trình SC-19 · Phân loại và chuyển phiếu báo hỏng</title>
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1600px; height: 900px; }
+  body {
+    font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    background: #ffffff; color: #1a2233;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .slide { width: 1600px; height: 900px; padding: 40px 64px 28px; display: flex; flex-direction: column; gap: 18px; }
+  .eyebrow { font-size: 20px; letter-spacing: .04em; color: #5b6578; text-transform: uppercase; font-weight: 600; }
+  .lead {
+    background: #1a3355; color: #fff; border-radius: 14px; padding: 22px 32px;
+  }
+  .lead .tag { font-size: 18px; font-weight: 700; color: #a9c4ec; letter-spacing: .05em; text-transform: uppercase; margin-bottom: 10px; }
+  .lead p { font-size: 31px; line-height: 1.32; font-weight: 600; }
+  .lead b { color: #ffd479; font-weight: 700; }
+  .grid { display: grid; grid-template-columns: 1.25fr 1fr; grid-template-rows: 1fr 1fr; gap: 18px; flex: 1; min-height: 0; }
+  .box { border: 2px solid #d6dce6; border-radius: 12px; padding: 16px 22px; display: flex; flex-direction: column; gap: 8px; }
+  .box h2 { font-size: 19px; font-weight: 700; color: #1a3355; letter-spacing: .04em; text-transform: uppercase; }
+  .box p, .box li { font-size: 21px; line-height: 1.34; }
+  .box ul { list-style: none; display: flex; flex-direction: column; gap: 4px; }
+  .tier { font-weight: 700; color: #1a3355; }
+  .risk { border-color: #e3a33b; background: #fff8ec; }
+  .risk h2 { color: #8a5a00; }
+  .num { font-weight: 700; }
+  .foot { font-size: 15px; color: #6b7487; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<div class="slide">
+  <div class="eyebrow">SC-19 · Trợ lý cư dân · Lộ trình 12 tháng cho việc phân loại và chuyển phiếu báo hỏng</div>
+
+  <section class="lead">
+    <div class="tag">1 · Kết luận</div>
+    <p>Đề nghị duyệt <b>chạy thử 90 ngày</b> với một BQL: AI phân loại, chuyển phiếu báo hỏng cho nhân viên tiếp nhận. Ngày <b>04/04/2027</b> giao kết quả cổng: <b>≥ 97% đúng bộ phận</b> trên <b>500 phiếu đánh giá</b>, <b>0 phiếu Cao bị hạ mức</b>. Chỉ bật tự chuyển khi đạt cổng và đủ hai chữ ký.</p>
+  </section>
+
+  <div class="grid">
+    <section class="box">
+      <h2>2 · Ba việc chính</h2>
+      <ul>
+        <li><span class="tier">Bây giờ, giao 04/04/2027:</span> quyền dùng dữ liệu, bộ đề 800 phiếu lịch sử; đánh giá phân loại, chuyển phiếu ở chế độ chạy bóng.</li>
+        <li><span class="tier">Tiếp theo:</span> 04/04/2027 quyết định chuẩn bị Mức 2; 03/07/2027 quyết định cho chạy Mức 2.</li>
+        <li><span class="tier">Sau này:</span> Mức 3 chỉ khi 3.000 phiếu không lỗi nghiêm trọng.</li>
+      </ul>
+    </section>
+    <section class="box">
+      <h2>3 · Cần gì</h2>
+      <p>BQL cho phép dùng <span class="num">800 phiếu</span> lịch sử ẩn danh và chạy bóng trước <span class="num">03/02/2027</span>; 2 người gán nhãn; pháp chế BQL ký hồ sơ rủi ro trước <span class="num">05/03/2027</span>. Tiền mặt ước lượng: hạ tầng <span class="num">3.120.000 đồng</span> cho 90 ngày, cộng LLM <span class="num">137 đồng mỗi phiếu</span>; cần lãnh đạo duyệt trần chi.</p>
+    </section>
+    <section class="box risk">
+      <h2>4 · Rủi ro lớn nhất</h2>
+      <p>Không BQL nào cho dùng phiếu thật; số đẹp chỉ nằm trên bộ đề tự soạn. <b>Kiểm sớm:</b> chưa có văn bản cho phép trước <span class="num">03/02/2027</span> thì dừng nhánh tự chuyển, chỉ giữ AI gợi ý.</p>
+    </section>
+    <section class="box">
+      <h2>5 · Khi nào xem lại</h2>
+      <ul>
+        <li><span class="tier">Ngày 30 (03/02):</span> quyền dữ liệu.</li>
+        <li><span class="tier">Ngày 60 (05/03):</span> số bấm giờ, hồ sơ rủi ro.</li>
+        <li><span class="tier">Ngày 90 (04/04):</span> có lỗi nghiêm trọng thì không bật; thiếu mẫu hoặc từ 90% đến dưới 97% thì gia hạn 30 ngày; dưới 90% thì dừng; đạt cổng thì ký rồi bật.</li>
+        <li><span class="tier">Có mô hình mới:</span> chạy lại bộ đề.</li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="foot">
+    <span>Số liệu khớp ngay-23/2-muc-tu-dong.md và 3-lo-trinh-ba-tang.md · chỉ chi phí mỗi lượt LLM là số đo; 137 đồng mỗi phiếu, hạ tầng, số phút là ước lượng</span>
+    <span>Nguyễn Văn Ngọc Sơn · 2A202603600</span>
+  </div>
+</div>
+</body>
+</html>

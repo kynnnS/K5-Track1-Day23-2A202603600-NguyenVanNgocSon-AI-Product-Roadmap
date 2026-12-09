@@ -102,13 +102,13 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Nhóm: <!-- Điền: tên hoặc số nhóm -->
-- Thành viên nhóm: <!-- Điền: chỉ họ tên, cách nhau bằng dấu ;. Làm một mình thì ghi tên mình -->
-- Repo làm chung của nhóm: <!-- Điền: link repo nhóm commit cuối buổi, hoặc ghi "làm một mình" -->
-- Sản phẩm AI của nhóm: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Nguyễn Văn Ngọc Sơn
+- Mã học viên: 2A202603600
+- Lớp: Track 1
+- Nhóm: làm một mình
+- Thành viên nhóm: Nguyễn Văn Ngọc Sơn
+- Repo làm chung của nhóm: làm một mình
+- Sản phẩm AI của nhóm: SC-19 · Trợ lý cư dân: chatbot giúp cư dân khu chung cư hỏi đáp nội quy có trích dẫn và báo hỏng, phản ánh ngay trong chat; AI phân loại phiếu, đề xuất mức ưu tiên và chuyển vào hàng đợi đúng bộ phận của Ban quản lý (BQL). Lộ trình này tập trung vào việc phân loại và chuyển phiếu cho BQL.
 
 | Nhiệm vụ | File |
 |---|---|
